@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="551aca61-d896-4619-8035-b4cdc1fefb4e" name="Changes" comment="" />
+    <list default="true" id="551aca61-d896-4619-8035-b4cdc1fefb4e" name="Changes" comment="kiril zaebal">
+      <change afterPath="$PROJECT_DIR$/received_photos/nate_1797288680.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client.py" beforeDir="false" afterPath="$PROJECT_DIR$/client.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,25 +24,41 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Natanchok&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Natanchok/cv2piska.git&quot;,
+    &quot;accountId&quot;: &quot;ce31d8f2-7de8-4744-9c21-c7beaf552ce0&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0956596943642396" />
-      <entry key="MS500" value="2.262473863181248" />
-      <entry key="S2" value="5.0778334540573695" />
-      <entry key="S5" value="7.319245703733553" />
-      <entry key="S10" value="8.780623000099364" />
-      <entry key="S30" value="12.328556889863206" />
-      <entry key="S60" value="14.80794268293431" />
-      <entry key="M2" value="16.62530783781755" />
-      <entry key="M5" value="17.972693440383225" />
-      <entry key="M10" value="18.472445483371455" />
-      <entry key="M15" value="18.64512939264198" />
-      <entry key="M30" value="18.821026219957055" />
-      <entry key="H1" value="19.015523027347015" />
-      <entry key="H2" value="23.257602485991576" />
-      <entry key="H4" value="46.59959781391276" />
-      <entry key="D1" value="149.44463805181516" />
-      <entry key="W1" value="189.26780823014977" />
+      <entry key="MS100" value="1.0035306626790288" />
+      <entry key="MS500" value="1.4930158694199183" />
+      <entry key="S2" value="2.8523953522268313" />
+      <entry key="S5" value="3.972057077623783" />
+      <entry key="S10" value="4.953321178242212" />
+      <entry key="S30" value="6.198722049497383" />
+      <entry key="S60" value="7.1104222755403335" />
+      <entry key="M2" value="8.452656955104253" />
+      <entry key="M5" value="10.594822727760334" />
+      <entry key="M10" value="13.909866210207833" />
+      <entry key="M15" value="16.762883986053502" />
+      <entry key="M30" value="21.828327939687927" />
+      <entry key="H1" value="25.808548527990038" />
+      <entry key="H2" value="31.85837796612798" />
+      <entry key="H4" value="55.1142516064606" />
+      <entry key="D1" value="159.53984398971346" />
+      <entry key="W1" value="200.92160112975077" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -47,36 +67,36 @@
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
       <entry key="S30" value="0.0" />
-      <entry key="S60" value="7.558751728815818E-194" />
-      <entry key="M2" value="3.162573775010577E-97" />
-      <entry key="M5" value="3.5142206789440526E-39" />
-      <entry key="M10" value="8.254364756336771E-20" />
-      <entry key="M15" value="2.380095921227347E-13" />
-      <entry key="M30" value="6.887121551969878E-7" />
-      <entry key="H1" value="0.001173112455032389" />
-      <entry key="H2" value="0.048432426287812934" />
-      <entry key="H4" value="0.3112224805702995" />
-      <entry key="D1" value="1.4667917839070184" />
-      <entry key="W1" value="1.9133419491854244" />
+      <entry key="S60" value="7.755247171874562E-202" />
+      <entry key="M2" value="3.203416785175175E-101" />
+      <entry key="M5" value="8.87274790870293E-41" />
+      <entry key="M10" value="1.311590349507717E-20" />
+      <entry key="M15" value="6.982390992109002E-14" />
+      <entry key="M30" value="3.730290034984361E-7" />
+      <entry key="H1" value="8.633602945171023E-4" />
+      <entry key="H2" value="0.04154917828407232" />
+      <entry key="H4" value="0.2882597903315531" />
+      <entry key="D1" value="1.4481736899184277" />
+      <entry key="W1" value="1.909853470725693" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0070010052938725" />
-      <entry key="MS500" value="2.2219131301810795" />
-      <entry key="S2" value="5.054328284076122" />
-      <entry key="S5" value="7.305601382298141" />
-      <entry key="S10" value="8.77238748113457" />
-      <entry key="S30" value="12.324594195906593" />
-      <entry key="S60" value="14.805527193337717" />
-      <entry key="M2" value="16.62394027492696" />
-      <entry key="M5" value="17.97209892547434" />
-      <entry key="M10" value="18.472139410884143" />
-      <entry key="M15" value="18.644923313102183" />
-      <entry key="M30" value="18.82092282775985" />
-      <entry key="H1" value="19.016637507154652" />
-      <entry key="H2" value="23.30587249640524" />
-      <entry key="H4" value="46.910360361824736" />
-      <entry key="D1" value="150.91107047269395" />
-      <entry key="W1" value="191.18108310632087" />
+      <entry key="MS100" value="0.9693462667723434" />
+      <entry key="MS500" value="1.4822926312968574" />
+      <entry key="S2" value="2.846851010368726" />
+      <entry key="S5" value="3.968775022204781" />
+      <entry key="S10" value="4.951158857217747" />
+      <entry key="S30" value="6.19731266818974" />
+      <entry key="S60" value="7.107614154749283" />
+      <entry key="M2" value="8.448788080950699" />
+      <entry key="M5" value="10.591837635531776" />
+      <entry key="M10" value="13.907964684554399" />
+      <entry key="M15" value="16.761493265680087" />
+      <entry key="M30" value="21.82755554869206" />
+      <entry key="H1" value="25.808996976790073" />
+      <entry key="H2" value="31.899598441634996" />
+      <entry key="H4" value="55.40198982934472" />
+      <entry key="D1" value="160.98764682577408" />
+      <entry key="W1" value="202.8313853535233" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -88,27 +108,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.client.executor": "Run",
-    "Python.server.executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/home/Natik/Documents/VS Code Projects/CV2",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.client.executor&quot;: &quot;Run&quot;,
+    &quot;Python.server.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/Natik/Documents/VS Code Projects/CV2&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="server" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="CV2" />
@@ -157,9 +177,42 @@
       <workItem from="1797280895321" duration="1000" />
       <workItem from="1797280925355" duration="16000" />
     </task>
+    <task id="LOCAL-00001" summary="hui">
+      <option name="closed" value="true" />
+      <created>1797327690724</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797327690724</updated>
+    </task>
+    <task id="LOCAL-00002" summary="kiril zaebal">
+      <option name="closed" value="true" />
+      <created>1797327743684</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797327743685</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="hui" />
+    <MESSAGE value="kiril zaebal" />
+    <option name="LAST_COMMIT_MESSAGE" value="kiril zaebal" />
   </component>
 </project>
