@@ -193,6 +193,7 @@ def start_client():
         if not nickname:
             print("Nickname cannot be empty.")
 
+        #yapidor
 
     # Send nickname as the first packet
     send_packet(client_socket, nickname.encode("utf-8"))
